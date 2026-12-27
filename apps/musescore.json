@@ -1,0 +1,16 @@
+{
+  "name": "MuseScore Studio",
+  "description": "Apps required for MuseScore Studio",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "Musescore.Musescore",
+      "name": "MuseScore Studio"
+    },
+    {
+      "source": "winget",
+      "identifier": "Muse.MuseHub",
+      "name": "MuseHub"
+    }
+  ]
+}

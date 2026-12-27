@@ -1,0 +1,34 @@
+{
+  "name": "NightlyLauncher",
+  "description": "Automatic updates for all of your favorite apps (useful for emulators)",
+  "apps": [
+    {
+      "source": "web_exe",
+      "architecture": "arm64",
+      "arguments": [
+        "/ALLUSERS",
+        "/VERYSILENT",
+        "/SUPPRESSMSGBOXES",
+        "/NORESTART",
+        "/SP-"
+      ],
+      "sha256": "c5dbc617ff0cc514ecec2345de8239cdd072bc25d14a4264d0374f3448633f82",
+      "identifier": "https://github.com/nxtroox/NightlyLauncher/releases/download/v0.1.0.0/NightlyLauncherSetup-win-arm64.exe",
+      "name": "NightlyLauncher (arm64)"
+    },
+    {
+      "source": "web_exe",
+      "architecture": "x64",
+      "arguments": [
+        "/ALLUSERS",
+        "/VERYSILENT",
+        "/SUPPRESSMSGBOXES",
+        "/NORESTART",
+        "/SP-"
+      ],
+      "sha256": "670074ac5882bd366c9f02f3d9e61414e679d049838534ac5d4f8d4bbf66b375",
+      "identifier": "https://github.com/nxtroox/NightlyLauncher/releases/download/v0.1.0.0/NightlyLauncherSetup-win-x64.exe",
+      "name": "NightlyLauncher (x64)"
+    }
+  ]
+}

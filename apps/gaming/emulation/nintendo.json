@@ -1,0 +1,11 @@
+{
+  "name": "Nintendo Emulators",
+  "description": "Emulators for commonly emulated Nintendo consoles",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "JeffreyPfau.mGBA",
+      "name": "mGBA"
+    }
+  ]
+}

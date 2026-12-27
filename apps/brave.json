@@ -1,0 +1,15 @@
+{
+  "name": "Brave Browser",
+  "description": "The preferred browser by NitroWin",
+  "apps": [
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "Brave.Brave",
+      "name": "Brave"
+    }
+  ]
+}

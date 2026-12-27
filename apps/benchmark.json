@@ -1,0 +1,16 @@
+{
+  "name": "Benchmarking",
+  "description": "Common applciations used for benchmarking",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "Guru3D.Afterburner",
+      "name": "MSI Afterburner"
+    },
+    {
+      "source": "winget",
+      "identifier": "CrystalDewWorld.CrystalDiskMark",
+      "name": "CrystalDiskMark"
+    }
+  ]
+}

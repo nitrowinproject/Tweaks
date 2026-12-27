@@ -1,0 +1,28 @@
+{
+  "name": "Generic Gaming",
+  "description": "Commonly used applications among gamers",
+  "apps": [
+    {
+      "source": "winget",
+      "architecture": "x64",
+      "identifier": "Discord.Discord",
+      "name": "Discord (x64)"
+    },
+    {
+      "source": "winget",
+      "architecture": "arm64",
+      "identifier": "Discord.Discord.arm64",
+      "name": "Discord (arm64)"
+    },
+    {
+      "source": "winget",
+      "identifier": "Valve.Steam",
+      "name": "Steam"
+    },
+    {
+      "source": "web_exe",
+      "identifier": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherSetup-x86_64.exe",
+      "name": "Epic Games Launcher"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rockstar Games Launcher",
+  "description": "Needed for GTA games",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "RockstarGames.Launcher",
+      "name": "Rockstar Games Launcher"
+    }
+  ]
+}

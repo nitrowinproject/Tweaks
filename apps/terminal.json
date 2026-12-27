@@ -1,0 +1,25 @@
+{
+  "name": "Terminal Apps",
+  "description": "Apps which you want if you use the terminal",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "Microsoft.WindowsTerminal",
+      "name": "Windows Terminal"
+    },
+    {
+      "source": "winget",
+      "identifier": "Microsoft.PowerShell",
+      "name": "PowerShell"
+    },
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "Starship.Starship",
+      "name": "Starship"
+    }
+  ]
+}

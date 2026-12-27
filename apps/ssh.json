@@ -1,0 +1,11 @@
+{
+  "name": "OpenSSH Client",
+  "description": "The OpenSSH client Windows feature",
+  "apps": [
+    {
+      "source": "feature",
+      "identifier": "OpenSSH.Client~~~~0.0.1.0",
+      "name": "OpenSSH Client"
+    }
+  ]
+}

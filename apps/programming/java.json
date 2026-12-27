@@ -1,0 +1,21 @@
+{
+  "name": "Java Development",
+  "description": "Tools required for Java Development",
+  "apps": [
+    {
+      "source": "winget",
+      "architecture": "x64",
+      "identifier": "Azul.Zulu.25.JDK",
+      "name": "Azul Zulu JDK 25 (x64)"
+    },
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "JetBrains.IntelliJIDEA",
+      "name": "IntelliJ IDEA"
+    }
+  ]
+}

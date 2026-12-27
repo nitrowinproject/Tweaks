@@ -1,0 +1,20 @@
+{
+  "name": ".NET Development",
+  "description": "Tools required for .NET Development",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "Microsoft.DotNet.SDK.11",
+      "name": "Microsoft .NET SDK 11.0"
+    },
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "JetBrains.Rider",
+      "name": "JetBrains Rider"
+    }
+  ]
+}

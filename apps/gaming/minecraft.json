@@ -1,0 +1,11 @@
+{
+  "name": "Minecraft",
+  "description": "Minecraft Launcher recommended by NitroWin",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "PrismLauncher.PrismLauncher",
+      "name": "Prism Launcher"
+    }
+  ]
+}

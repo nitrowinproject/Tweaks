@@ -1,0 +1,26 @@
+{
+  "name": "Basic Utilies",
+  "description": "Basic utility programs you will probably install anyway",
+  "apps": [
+    {
+      "source": "winget",
+      "identifier": "M2Team.NanaZip",
+      "name": "NanaZip"
+    },
+    {
+      "source": "winget",
+      "identifier": "CodecGuide.K-LiteCodecPack.Mega",
+      "name": "K-Lite Mega Codec Pack"
+    },
+    {
+      "source": "winget",
+      "identifier": "DuongDieuPhap.ImageGlass",
+      "name": "ImageGlass"
+    },
+    {
+      "source": "winget",
+      "identifier": "9MZ95KL8MR0L",
+      "name": "Snipping Tool"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Official Tweaks",
+  "owner": "nitrowinproject",
+  "features": {
+    "apps": true,
+    "configs": false,
+    "tweaks": false
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "sets": [
+    {
+      "path": "benchmark.json",
+      "enabled": false
+    },
+    {
+      "path": "brave.json",
+      "enabled": true
+    },
+    {
+      "path": "cpp_runtimes.json",
+      "enabled": true
+    },
+    {
+      "path": "gaming/emulation/nintendo.json",
+      "enabled": false
+    },
+    {
+      "path": "gaming/generic.json",
+      "enabled": false
+    },
+    {
+      "path": "gaming/minecraft.json",
+      "enabled": false
+    },
+    {
+      "path": "gaming/rockstar.json",
+      "enabled": false
+    },
+    {
+      "path": "programming/dotnet.json",
+      "enabled": false
+    },
+    {
+      "path": "programming/generic.json",
+      "enabled": false
+    },
+    {
+      "path": "programming/java.json",
+      "enabled": false
+    },
+    {
+      "path": "musescore.json",
+      "enabled": false
+    },
+    {
+      "path": "nightlylauncher.json",
+      "enabled": false
+    },
+    {
+      "path": "ssh.json",
+      "enabled": false
+    },
+    {
+      "path": "sysadmin.json",
+      "enabled": false
+    },
+    {
+      "path": "terminal.json",
+      "enabled": false
+    },
+    {
+      "path": "utilities/advanced.json",
+      "enabled": false
+    },
+    {
+      "path": "utilites/basic.json",
+      "enabled": true
+    }
+  ]
+}

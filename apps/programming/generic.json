@@ -1,0 +1,25 @@
+{
+  "name": "Generic Programming",
+  "description": "Tools used for programming in multiple programming languages",
+  "apps": [
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "Git.Git",
+      "name": "Git"
+    },
+    {
+      "source": "winget",
+      "identifier": "GnuPG.Gpg4win",
+      "name": "Gpg4win"
+    },
+    {
+      "source": "winget",
+      "identifier": "ZedIndustries.Zed",
+      "name": "Zed"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Advanced Utilities",
+  "description": "Utility programs intended for power users",
+  "apps": [
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "LocalSend.LocalSend",
+      "name": "LocalSend"
+    },
+    {
+      "source": "winget",
+      "identifier": "REALiX.HWiNFO",
+      "name": "HWiNFO"
+    },
+    {
+      "source": "winget",
+      "identifier": "CrystalDewWorld.CrystalDiskInfo",
+      "name": "CrystalDiskInfo"
+    },
+    {
+      "source": "winget",
+      "identifier": "Gyan.FFmpeg",
+      "name": "FFmpeg"
+    }
+  ]
+}

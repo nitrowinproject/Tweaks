@@ -1,0 +1,15 @@
+{
+  "name": "Sysadmin Tools",
+  "description": "Tools commonly used by sysadmins",
+  "apps": [
+    {
+      "source": "winget",
+      "arguments": [
+        "--scope",
+        "machine"
+      ],
+      "identifier": "WinSCP.WinSCP",
+      "name": "WinSCP"
+    }
+  ]
+}

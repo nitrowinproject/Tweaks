@@ -1,0 +1,39 @@
+{
+  "name": "Microsoft Visual C++ v14 Runtimes",
+  "description": "Required by most programs written in C++ (also required by most drivers)",
+  "apps": [
+    {
+      "source": "web_exe",
+      "architecture": "x64",
+      "arguments": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "identifier": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "name": "Microsoft Visual C++ v14 Redistributable (x64)"
+    },
+    {
+      "source": "web_exe",
+      "architecture": "x86",
+      "arguments": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "identifier": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "name": "Microsoft Visual C++ v14 Redistributable (x86)"
+    },
+    {
+      "source": "web_exe",
+      "architecture": "arm64",
+      "arguments": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "identifier": "https://aka.ms/vc14/vc_redist.arm64.exe",
+      "name": "Microsoft Visual C++ v14 Redistributable (arm64)"
+    }
+  ]
+}
